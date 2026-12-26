@@ -80,19 +80,83 @@
 .voicemail-body [id]{scroll-margin-block-start:1.25rem}
 @media(max-width:540px){.voicemail .credit{gap:.22rem 1rem}.voicemail .small{font-size:.9rem}.voicemail .tag{letter-spacing:.075em}.voicemail .tag:lang(ar){letter-spacing:0;font-size:1.03rem}.voicemail .edition{font-size:.92rem}.voicemail .edition:lang(ar){font-size:1.08rem}.voicemail .byline{gap:.33rem .72rem}.voicemail-body .recap,.voicemail-body .compare,.voicemail-body .read-aloud{padding:.9rem}.voicemail-body .recap{gap:.76rem}.voicemail-body .recap svg{width:29px;height:29px}.voicemail-body .sentence:lang(en){font-size:1.115rem}}
 @media(forced-colors:active){.voicemail-body .recap,.voicemail-body summary.solid{border:1px solid ButtonText}.voicemail-body .meter span{background:Highlight}.voicemail-body mark{color:MarkText;background:Mark}}
+.voicemail-body .voice-note{margin:1.2rem 0 1rem;padding:1rem 1.08rem .64rem;border-radius:14px;background:var(--soft);min-width:0}
+.voicemail-body .voice-line{display:flex;align-items:center;justify-content:space-between;gap:.45rem;flex-wrap:wrap;margin:0 0 .5rem}
+.voicemail-body .voice-title{font:700 var(--ui)/1.4 var(--sans);color:var(--deep)}
+.voicemail-body .voice-index{font:700 .87em/1.3 var(--sans);font-variant-numeric:tabular-nums;color:var(--purple);margin-inline-end:.48em}
+.voicemail-body audio{display:block;width:100%;min-width:0;height:54px;margin:.1rem 0 .24rem}
+.voicemail-body .cue-text>summary{font-weight:550;font-size:var(--small);padding:.38rem 0;min-height:44px}
+.voicemail-body .cue-text>summary::after{font-size:1.32em}
+.voicemail-body .cue-text p{font:400 var(--ui)/1.58 var(--sans);margin:.23rem 0 .55rem}
+.voicemail-body .cue-text p:lang(ar){line-height:1.8}
+.voicemail-body .cue-text blockquote{font-size:var(--copy);line-height:var(--lh);margin:0 0 .38rem}
+.voicemail-body .voice-note .sub{font-size:var(--small);font-variant-numeric:tabular-nums}
+.voicemail-body .voice-try>summary,.voicemail-body .contrast>summary{border-block:1px solid var(--line)}
+.voicemail-body .voice-try{margin:1.5rem 0}
+.voicemail-body .voice-note .direct{font-size:var(--small);display:inline-block;padding:.35em 0 .75em}
+.voicemail-body .voice-note .direct[hidden]{display:none}
+.voicemail-body .voice-note:focus-within{box-shadow:0 0 0 2px var(--purple)}
+.voicemail-body .voice-note audio:focus-visible{outline:2px solid var(--purple);outline-offset:2px;border-radius:1rem}
+@media(max-width:420px){.voicemail-body .voice-note{padding:.82rem .68rem .46rem}.voicemail-body .voice-title{font-size:1.04rem}.voicemail-body .voice-title:lang(ar){font-size:1.22rem}}
+@media(forced-colors:active){.voicemail-body .voice-note{border:1px solid CanvasText}}
 </style></head><body><div id="root"><span id="top" tabindex="-1"></span><a class="skip" href="#main">تخطّ إلى المحتوى</a><header><div class="frame mast"><a class="logo" href="/ar/" aria-label="دانيال نادر، الرئيسية"><img class="onLight" src="/_astro/Journal-Arabic-First-on-Light.D6Abqvap.svg" alt="" width="276" height="71"><img class="onDark" src="/_astro/Journal-Arabic-First-on-Dark.CzJ1oToi.svg" alt="" width="276" height="71"></a><div class="tools"><a class="locale" href="/experiments/three-words/" lang="en" hreflang="en">English</a><button type="button" class="circle needsJs" data-theme-button data-light="الوضع الفاتح" data-dark="الوضع الداكن" aria-label="الوضع الداكن" title="الوضع الداكن"><svg class="themeMoon" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z"></path></svg><svg class="themeSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z"></path></svg></button><button type="button" class="circle menubtn needsJs" aria-controls="main-nav" aria-expanded="false" data-open="فتح القائمة" data-close="إغلاق القائمة" aria-label="فتح القائمة"><svg class="whenClosed" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 9h16.5m-16.5 6.75h16.5"></path></svg><svg class="whenOpen" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12"></path></svg></button></div><nav id="main-nav" aria-label="الرئيسية"><a href="/ar/writing/">كتابات</a><a href="/ar/#experiments" aria-current="location">تجارب</a><a href="/ar/#about">عنّي</a></nav></div></header><main id="main" tabindex="-1"><article class="reader test voicemail">
-<div class="titleblock"><div class="byline"><div class="tag">بعد التفكير<span class="dot" aria-hidden="true">/</span>تجربة قصيرة</div><div class="small">حكاية متخيّلة</div></div><h1>الكلمات الثلاث التي أريد استعادتها</h1><div class="sectionRow credit"><span>بقلم دانيال نادر</span><a class="other" href="/experiments/three-words/" lang="en" hreflang="en" dir="ltr">Read in English</a></div><p class="edition">نُشر في <time datetime="2026-12-23">٢٣ ديسمبر ٢٠٢٦</time>. حُدّث في <time datetime="2026-12-26">٢٦ ديسمبر ٢٠٢٦</time>.</p></div>
+<div class="titleblock"><div class="byline"><div class="tag">بعد التفكير<span class="dot" aria-hidden="true">/</span>تجربة قصيرة</div><div class="small">حكاية متخيّلة بصوت مولّد بالذكاء الاصطناعي</div></div><h1>الكلمات الثلاث التي أريد استعادتها</h1><div class="sectionRow credit"><span>بقلم دانيال نادر</span><a class="other" href="/experiments/three-words/" lang="en" hreflang="en" dir="ltr">Read in English</a></div><p class="edition">نُشر في <time datetime="2026-12-23">٢٣ ديسمبر ٢٠٢٦</time>. حُدّث في <time datetime="2026-12-26">٢٦ ديسمبر ٢٠٢٦</time>.</p></div>
 
 <div class="voicemail-body">
 <p>وأنت خارج من العمل، تجد رسالة صوتية من أمّك مدّتها ستّ ثوانٍ.</p>
 <div class="recap"><svg viewBox="0 0 36 36" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 16v4m5-9v14m5-19v24m5-17v10m5-15v20m5-15v10m5-7v4"></path></svg><div><div class="k">ملخّص الذكاء الاصطناعي</div><p class="sentence">تريد أمّك أن تتصل بها عندما تتفرّغ.</p></div></div>
 <label class="q" for="r-ar1">ماذا ستكتب لها؟</label><textarea dir="auto" autocomplete="off" spellcheck="false" id="r-ar1" aria-describedby="privacy-ar1" rows="2" placeholder="اكتب ردّك هنا أو فكّر فيه فقط."></textarea><p class="note" id="privacy-ar1">لن ترسل هذه الصفحة ردّك ولن تحفظه.</p>
 <details class="message">
-<summary class="solid"><span class="start">اقرأ ما قالته أمّك حرفيًا</span><span class="alt">أخفِ نصّ الرسالة</span></summary>
+<summary class="solid"><span class="start">اسمع رسالة أمّك أو اقرأها</span><span class="alt">أغلِق الرسالة</span></summary>
+<section class="voice-note" aria-labelledby="recording-1" id="listen-1">
+<div class="voice-line"><div class="voice-title" id="recording-1">رسالة أمّي</div><span class="sub">٦ ثوانٍ</span></div>
+<audio controls preload="none" aria-labelledby="recording-1" aria-describedby="cue-1" src="/audio/three-words/ar-original.mp3"></audio>
+<a class="direct" href="/audio/three-words/ar-original.mp3" hidden>افتح الملفّ الصوتي</a>
+<details class="cue-text"><summary>وصف نبرة الصوت</summary>
+
+<p id="cue-1">تتكلّم بصوت خافت يكاد يكون همسًا. تمرّ ثانيتان قبل أن تقول الكلمات الثلاث الأخيرة.</p>
+</details>
+</section>
 <div class="quote" id="transcript"><div class="k">أمّي</div>
 <blockquote>«كلّمني لمّا تفضى. <mark>اشتقت لك كثير.</mark>»</blockquote></div>
 <p><strong>هل ستُرسل الردّ نفسه؟</strong></p><p>كنت سأكتب لها «أكلّمك وأنا راجع». سأكتبها كما هي. لكنّي سأبدأ بـ«وأنا كمان اشتقت لك يا أمّي».</p><p class="punch" id="reply">اختصر هاتفي رسالتها. وكاد يختصر ردّي أيضًا.</p>
-<h2>جرّب أن تقولها مرّتين.</h2>
+<h2>أيّ الرسالتين ستردّ عليها أوّلًا؟</h2>
+<p>استمع إلى هاتين النسختين قبل أن تقرّر. ستسمع الكلمات نفسها في كلتيهما.</p>
+<section class="voice-note" aria-labelledby="recording-2" id="listen-2">
+<div class="voice-line"><div class="voice-title" id="recording-2">النسخة الثانية</div></div>
+<audio controls preload="none" aria-labelledby="recording-2" aria-describedby="cue-2" src="/audio/three-words/ar-short.mp3"></audio>
+<a class="direct" href="/audio/three-words/ar-short.mp3" hidden>افتح الملفّ الصوتي</a>
+<details class="cue-text"><summary>اقرأ نصّ الرسالة ووصف الصوت</summary>
+<blockquote>«كلّمني لمّا تفضى. اشتقت لك كثير.»</blockquote>
+<p id="cue-2">الصوت الخافت نفسه، لكنّ الجملة الثانية تأتي فورًا تقريبًا.</p>
+</details>
+</section>
+<section class="voice-note" aria-labelledby="recording-3" id="listen-3">
+<div class="voice-line"><div class="voice-title" id="recording-3">النسخة الثالثة</div></div>
+<audio controls preload="none" aria-labelledby="recording-3" aria-describedby="cue-3" src="/audio/three-words/ar-warm.mp3"></audio>
+<a class="direct" href="/audio/three-words/ar-warm.mp3" hidden>افتح الملفّ الصوتي</a>
+<details class="cue-text"><summary>اقرأ نصّ الرسالة ووصف الصوت</summary>
+<blockquote>«كلّمني لمّا تفضى. اشتقت لك كثير.»</blockquote>
+<p id="cue-3">نبرتها أبهج، كأنّها تبتسم. والوقفة قصيرة كما في النسخة الثانية.</p>
+</details>
+</section>
+<p>في النسخة الثانية، اختصرتُ وقفة الثانيتين إلى جزء من الثانية. وفي الثالثة، أبقيتُ الوقفة قصيرة وأضفتُ ابتسامة إلى صوتها.</p>
+<p><strong>هل شعرتَ في إحداهما أنّها بحاجة إلى أن تكلّمها الآن؟</strong></p>
+<h2>عُد إلى لحظة الصمت الأولى.</h2>
+<section class="voice-note" aria-labelledby="recording-4" id="listen-4">
+<div class="voice-line"><div class="voice-title" id="recording-4">النسخة الرابعة</div><span class="sub">٦ ثوانٍ</span></div>
+<audio controls preload="none" aria-labelledby="recording-4" aria-describedby="cue-4" src="/audio/three-words/ar-cup.mp3"></audio>
+<a class="direct" href="/audio/three-words/ar-cup.mp3" hidden>افتح الملفّ الصوتي</a>
+<details class="cue-text"><summary>اقرأ نصّ الرسالة ووصف الصوت</summary>
+<blockquote>«كلّمني لمّا تفضى. اشتقت لك كثير.»</blockquote>
+<p id="cue-4">صوتها الخافت كما سمعته أوّل مرّة. وفي ثانيتَي الصمت تسمع رنّة فنجان يلامس صحنه.</p>
+</details>
+</section>
+<p><strong>هل تخيّلتها في المطبخ؟</strong></p>
+<p class="punch">أنا من وضع الفنجان هناك.</p>
+<p>أخذتُ التسجيل الأوّل وأضفتُ إليه رنّة فنجان يلامس صحنه. لم أغيّر صوتها، ولم أختصر لحظة الصمت بين الجملتين.</p>
+<p>في المرّة الأولى، خُيّل إليّ أنّها تردّدت قبل أن تقول «اشتقت لك كثير». وفي الثانية، تخيّلتها تضع فنجان الشاي على الطاولة. وقد تكون فعلت الأمرين معًا.</p>
+<details class="voice-try"><summary>جرّبها بصوتك</summary>
 <div class="read-aloud">
 <p>اقرأ هذه العبارة بصوت مسموع وأنت تبتسم، في نَفَس واحد.</p><blockquote>«كلّمني لمّا تفضى. اشتقت لك كثير.»</blockquote>
 <p>الآن أعد قراءة الجملة الأولى. حين تصل إلى النقطة، اضغط على الزرّ أدناه. وعندما تظهر الكلمات الثلاث الأخيرة، قلها بصوت أخفض قليلًا.</p>
@@ -103,12 +167,22 @@
 <p class="last" id="pause">«اشتقت لك كثير.»</p>
 </details>
 </div>
-<p><strong>هل تغيّرت ملامح وجهها في خيالك؟</strong></p><p>ربّما تردّدت قبل أن تقولها. وربّما كانت ترتشف الشاي. أسمع الصمت بين الجملتين. أمّا سببه فلا أسمعه.</p>
+</details>
 <h2>وهناك شيء لم أخبرك به.</h2>
 <details class="history"><summary>اقرأ آخر رسالة كتبتُها لأمّي</summary>
 <div class="bubble" id="context"><div class="k">مساء الأحد · أنا</div><p>بكرا أكلّمك. وعد.</p></div>
 <p>اليوم الخميس. ولم أتّصل.</p><p class="punch">دام صمتها ثانيتين. أمّا صمتي فبدأ يوم الاثنين.</p>
-<p>كلّ ما رويتُه لك عن رسالتها الصوتية صحيح. لكنّني انتظرت حتى الآن لأخبرك بما حدث يوم الأحد. هل تغيّر فهمك لكلامها؟</p>
+<p>كلّ ما رويتُه لك عن رسالتها الصوتية صحيح. لكنّني انتظرت حتى الآن لأخبرك بما حدث يوم الأحد.</p>
+<section class="voice-note" aria-labelledby="recording-5" id="listen-5">
+<div class="voice-line"><div class="voice-title" id="recording-5">الرسالة الأولى من جديد</div><span class="sub">٦ ثوانٍ</span></div>
+<audio controls preload="none" aria-labelledby="recording-5" aria-describedby="cue-5" src="/audio/three-words/ar-original.mp3"></audio>
+<a class="direct" href="/audio/three-words/ar-original.mp3" hidden>افتح الملفّ الصوتي</a>
+<details class="cue-text"><summary>وصف نبرة الصوت</summary>
+<blockquote>«كلّمني لمّا تفضى. اشتقت لك كثير.»</blockquote>
+<p id="cue-5">تتكلّم بصوت خافت يكاد يكون همسًا. تمرّ ثانيتان قبل أن تقول الكلمات الثلاث الأخيرة.</p>
+</details>
+</section>
+<p><strong>هذا هو التسجيل الأوّل نفسه. لم أغيّر فيه شيئًا. والآن، بعدما قرأتَ رسالتي، هل تسمع في صوتها شيئًا مختلفًا؟</strong></p>
 <label class="q" for="r-ar2">ماذا ستقول لها الآن؟</label><textarea dir="auto" autocomplete="off" spellcheck="false" id="r-ar2" aria-describedby="privacy-ar2" rows="2" placeholder="ويمكنك طبعًا أن تُبقي ردّك الأوّل."></textarea><p class="note" id="privacy-ar2">لن ترسل هذه الصفحة ردّك ولن تحفظه.</p>
 <h2>كيف يمكن أن يضلّلنا ملخّص الذكاء الاصطناعي؟</h2>
 <p>لو سألتُ «ماذا عليّ أن أفعل؟» لكان الملخّص الأوّل جوابًا وافيًا. لكنّني قرأته وكأنّني سألتُ «ماذا قالت أمّي؟». وهكذا حوّلتُ «اشتقت لك كثير» إلى مهمّة في قائمة أعمالي.</p>
@@ -127,7 +201,7 @@
 <p>هل سيتحسّن الذكاء الاصطناعي في فهم هذه التفاصيل؟ أتوقّع ذلك. أمّا أنا فأمضيتُ عمري كلّه أتدرّب على فهم هذا الصوت بالذات، وما زلت أحتاج إلى أن أسأل.</p>
 <blockquote>«آسف يا أمّي إنّي ما كلّمتك الاثنين. وأنا كمان اشتقت لك. كيفك؟»</blockquote>
 </div>
-<details class="foot"><summary>عن التجربة والأبحاث</summary><p>الرسالتان والملخّصان من نسج الخيال، ومدّة الصمت جزء من التجربة. هذه تجربة قراءة لا تستخدم الميكروفون، ولا تختبر أداء أيّ منتج بعينه.</p>
+<details class="foot"><summary>عن التجربة والأبحاث</summary><p>صنعتُ هذه الرسائل المتخيّلة باستخدام «إليفن لابز». التسجيل واحد في النسختين الأولى والثانية، والفرق بينهما مدّة الصمت. الثالثة قراءة جديدة بالصوت الاصطناعي نفسه. وفي الرابعة أضفتُ مؤثّرًا صوتيًا إلى الأولى. الرسالة النصّية والملخّصان من نسج الخيال. لا تختبر هذه التجربة منتجًا بعينه، ولا تستخدم الميكروفون ولا تحفظ ردودك.</p>
 <ul id="sources"><li><a rel="noreferrer noopener" target="_blank" href="https://openai.com/index/hello-gpt-4o/">ما الذي يتغيّر حين يتلقّى النظام تسجيلًا صوتيًا بدل النصّ؟</a></li><li><a rel="noreferrer noopener" target="_blank" href="https://aclanthology.org/2023.emnlp-main.606/">ما الذي تعجز الكلمات وحدها عن نقله من نبرة الصوت؟</a></li><li><a rel="noreferrer noopener" target="_blank" href="https://aclanthology.org/2025.findings-naacl.471/">كيف تستعين النماذج بنبرة الصوت للإجابة عن أسئلة مسموعة؟</a></li><li><a rel="noreferrer noopener" target="_blank" href="https://arxiv.org/abs/2504.00025">كيف قد تُغفل ملخّصات الأبحاث العلمية بعض القيود على النتائج؟</a></li></ul>
 <p>تتناول هذه المصادر مهامّ مختلفة. ولم يختبر أيّ منها مدى قدرة تطبيق على فهم أمّك.</p></details>
 </details>
@@ -135,4 +209,31 @@
 </div>
 <div class="more"><a class="move" href="/ar/writing/"><span>المزيد من الكتابات</span><svg class="flow" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path></svg></a></div>
 </article></main><footer class="frame"><span>دانيال نادر <i aria-hidden="true">/</i> مدوّنة شخصية</span><a class="totop" href="#top">العودة للأعلى<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5 12 3m0 0 7.5 7.5M12 3v18"></path></svg></a></footer></div><script type="module">var e=document.documentElement,t=document.querySelector(`[data-theme-button]`),n=document.querySelector(`.menubtn`),r=document.querySelector(`#main-nav`),i=document.querySelector(`header`);function a(){let n=e.dataset.theme===`dark`,r=(n?t?.dataset.light:t?.dataset.dark)??``;t?.setAttribute(`aria-label`,r),t?.setAttribute(`title`,r),document.querySelectorAll(`meta[name="theme-color"]`).forEach(e=>{e.content=n?`#090A12`:`#FCFBFF`})}t?.addEventListener(`click`,()=>{e.dataset.theme=e.dataset.theme===`dark`?`light`:`dark`;try{localStorage.setItem(`theme`,e.dataset.theme)}catch{}a()}),a();function o(e){r?.classList.toggle(`shown`,e),n?.setAttribute(`aria-expanded`,String(e)),n?.setAttribute(`aria-label`,(e?n.dataset.close:n.dataset.open)??``)}var s=()=>n?.getAttribute(`aria-expanded`)===`true`;n?.addEventListener(`click`,()=>o(!s())),r?.addEventListener(`click`,e=>{e.target.closest(`a`)&&o(!1)}),document.addEventListener(`keydown`,e=>{e.key===`Escape`&&s()&&(o(!1),n?.focus())});for(let e of[`pointerdown`,`focusin`])document.addEventListener(e,e=>{s()&&!i?.contains(e.target)&&o(!1)});window.addEventListener(`pageshow`,()=>o(!1));</script>
+<script>
+(() => {
+  const story = document.querySelector('.voicemail-body');
+  if (!story) return;
+  const players = Array.from(story.querySelectorAll('audio'));
+  for (const player of players) {
+    player.addEventListener('play', () => {
+      for (const other of players) {
+        if (player !== other && !other.paused) other.pause();
+      }
+    });
+    const link = player.parentElement.querySelector('.direct');
+    if (link) {
+      const fallback = () => { link.hidden = false; };
+      if (player.error || !player.canPlayType('audio/mpeg')) fallback();
+      player.addEventListener('error', fallback);
+    }
+  }
+  story.addEventListener('toggle', event => {
+    const panel = event.target;
+    if (panel.tagName === 'DETAILS' && !panel.open) {
+      for (const clip of panel.querySelectorAll('audio')) clip.pause();
+    }
+  }, true);
+  window.addEventListener('pagehide', () => { for (const player of players) player.pause(); });
+})();
+</script>
 </body></html>
