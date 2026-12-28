@@ -1,7 +1,6 @@
-# danielnader.blog holding page
+# danielnader.blog
 
-Temporary, static holding page for `danielnader.blog`, served by GitHub Pages.
+Published files of `danielnader.blog`, Daniel Nader's personal journal in English and Arabic. GitHub Pages serves the site from the `main` branch of this repository.
 
-- Rebuilt on 9 November 2026 to match the Canva page (design `DAHZKuK3BM0`) that was offline after the Canva domain connection was suspended on 8 November 2026.
-- One self-contained `index.html`: fonts (OFL 1.1) and the metadata-stripped headshot are embedded. No scripts, no external requests, light appearance only, `noindex` to match the previous search setting.
-- The full blog is developed separately in a private repository. This repository only holds the public holding page.
+- These are built files, generated from a private source repository and replaced at each release. Changes made here directly would be lost.
+- The site is fully static, with no analytics, trackers, or requests to other sites. Fonts are self-hosted; see `third-party-notices.txt`.
